@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quartos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="menu">
+            <h1>Hotel Nikito</h1>
+
+            <div class="opcoes">
+                <div class="opcao escolhida"><a href="./">Quartos</a></div>
+            </div>
+
+            <div class="user">
+                <img src="https://cdn-icons-png.flaticon.com/512/219/219983.png">
+                <p>Gerente Nikito</p>
+            </div>
+        </div>
+
+        <div class="screen">
+            <div class="header">
+                <h2>Quartos Cadastrados</h2>
+                <button id="btnPrincipal" onclick="abrirModal()">+ Novo Quarto</button>
+            </div>
+
+            <hr class="traco">
+
+            <div class="tabela">
+                <table>
+                    <thead></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal" style="display:none;">
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/89/89977.png">
+        </div>
+
+        <h2>Cadastrar Quarto</h2>
+
+        <label>Número</label>
+        <input type="text" id="numeroQuarto">
+
+        <label>Tipo</label>
+        <select id="tipo">
+            <option value="" disabled selected>Selecione</option>
+            <option value="suite">Suite</option>
+            <option value="standart">Standart</option>
+            <option value="luxo">Luxo</option>
+        </select>
+
+        <div class="buttons">
+            <button onclick="cadastrarQuarto()">Cadastrar</button>
+            <button onclick="fecharModal()">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modalReserva" style="display:none;">
+        <h2>Nova Reserva</h2>
+
+        <label>Hóspede</label>
+        <input type="text" id="hospede">
+
+        <label>Entrada</label>
+        <input type="date" id="dataEntrada">
+
+        <label>Saída</label>
+        <input type="date" id="dataSaida">
+
+        <div class="buttons">
+            <button onclick="cadastrarReserva()">Cadastrar</button>
+            <button onclick="fecharModalReserva()">Cancelar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
